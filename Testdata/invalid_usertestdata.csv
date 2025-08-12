@@ -1,0 +1,12 @@
+username,password,expected
+testkiran@gmail.com,123456,Warning: No match for E-Mail Address and/or Password.
+testkiran@gmail.com,123456,Warning: No match for E-Mail Address and/or Password.
+test,123456,Warning: No match for E-Mail Address and/or Password.
+test123@,123456,Warning: No match for E-Mail Address and/or Password.
+1233@,123466,Warning: No match for E-Mail Address and/or Password.
+ab@fdg,123456,Warning: No match for E-Mail Address and/or Password.
+test@test.gamil,123456,Warning: No match for E-Mail Address and/or Password.
+test.122@,123456,Warning: No match for E-Mail Address and/or Password.
+test#@#.gmail,123456,Warning: No match for E-Mail Address and/or Password.
+test.tes.rngmail,123456,Warning: No match for E-Mail Address and/or Password.
+abc.in.gmail,123456,Warning: No match for E-Mail Address and/or Password.
