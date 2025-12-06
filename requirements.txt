@@ -1,0 +1,5 @@
+selenium
+openpyxl
+allure-pytest
+pytest-html
+pytest
